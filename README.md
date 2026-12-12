@@ -157,4 +157,4 @@ Building scalable web applications and exploring AI/ML solutions 🚀
 ## 📫 Contact
 
 - 📧 Email: durgeshnandan748@gmail.com  
-- 💬 Ask me about: MERN Stack & DSA
+- 💬 Ask me about: MERN Stack & AI
